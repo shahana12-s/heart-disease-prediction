@@ -155,14 +155,3 @@ The Framingham analysis also uses a confusion matrix to compare actual and predi
 
 ---
 
-## 📁 Project Structure
-
-```text
-Heart-Disease-Prediction/
-│
-├── Copy_of_heart_disease_combined.ipynb
-├── README.md
-└── Screenshot 2026-11-28 191331.png
-```
-
----
